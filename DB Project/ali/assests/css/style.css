@@ -1,0 +1,577 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200&display=swap');
+
+.nav-buttons{
+    margin-left: 50%;
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Poppins',sans-serif;
+
+}
+
+h1{
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+h2{
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+h3{
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+h4{
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+h5{
+    font-size: 1rem;
+    font-weight: 400;
+}
+h6{
+    color: #fff;
+}
+
+button{
+    font-size: 0.8rem;
+    font-weight: 900;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    background-color: #1d1d1d;
+    color: aliceblue;
+    padding: 13px 30px ;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: .5s ease;
+}
+button:hover{
+    background-color: coral;
+}
+
+
+
+
+
+
+
+.navbar{
+  height: 80px;
+    font-size: 16px;
+    padding-top: 2rem !important;
+    padding-bottom: 2rem !important;
+    top: 0;
+    left: 0;
+    box-shadow: 0 5px 10px rgb(41, 41, 41);
+}
+.navbar-light .navbar-nav .nav-link{
+    padding: 0 20px;
+    color: black;
+    transition: .4s ease;
+}
+.navbar-nav i:hover {
+    color: coral;
+}
+.nav-link:hover{
+    color: coral;
+}
+.navbar i{
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 0 0.7px  ;
+    
+    transition: .4s ease;
+    cursor: pointer;
+    margin-top: 2px;
+    margin-left: 8px;
+}
+
+@media only screen and (max-width:990px) {
+    .nav-buttons{
+        margin: 10px;
+
+    }
+    .nav-buttons ul{
+        margin: 1rem;
+        justify-content: flex-start;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    
+    
+}
+
+
+#home{
+    background-image: url(/assests/imgs/img1.jpg);
+
+width: 100%;
+height: 100vh;
+background-size: cover;
+display: flex;
+flex-direction: column ;
+justify-content: center;
+align-items: flex-start;
+background-position-x: 40;
+background-position-y: 85px;
+}
+#home   span{
+    color: coral;
+}
+/* Chachu */
+
+#new .row {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .image-container {
+    position: relative;
+    width: 100%;
+    height: 0;
+    padding-bottom: 100%;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+  }
+  
+  .image-container img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+  
+  .image-container:hover {
+    transform: scale(1.1);
+  }
+  
+  .image-container:hover img {
+    transform: scale(1.1);
+  }
+  
+  .details {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.8);
+    transition: opacity 0.3s ease;
+    opacity: 0;
+  }
+  
+  .image-container:hover .details {
+    opacity: 1;
+  }
+  
+  .button-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: transform 0.3s ease;
+  }
+  
+  .image-container:hover .button-container {
+    transform: translate(-50%, -50%) scale(1.1);
+  }
+  
+  .button-container button {
+    background-color: rgba(0, 0, 0, 0.658);
+    border: 1px solid #ccc;
+    padding: 10px 20px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .button-container button:hover {
+    background-color: coral;
+  }
+  
+  @media (max-width: 767px) {
+    .row {
+      flex-wrap: wrap;
+    }
+    
+    .col-lg-4 {
+      flex-basis: 100%;
+      max-width: 100%;
+    }
+  }
+  
+  /* chachu */
+
+
+
+  /* product image */
+  .product-image {
+    height: 200px; /* Adjust the height as needed */
+    transition: .3s all;
+  }
+  
+  /* product */
+  .product{
+    cursor: pointer;
+    margin-bottom: 2rem;
+  }
+  .product:hover .product-image{
+    opacity: .7;
+  }
+
+
+.product .buy-button{
+  background-color: coral;
+   transform: translateY(50px);
+  opacity: 0;
+  transition: 0.3s all;
+  }
+  .product:hover .buy-button{
+    transform: translateX(0px);
+    opacity: 1;
+  }
+  hr{
+    width: 60px;
+    color: coral;
+    height: 3px !important;
+    opacity: 1 !important;
+    background-color: coral;
+  }
+
+
+  .star{
+    padding: 10px 0;
+
+  }
+  .star i{
+    font-size: .9rem;
+    color: goldenrod;
+  }
+
+
+  #banner{
+    background-image: url(/assests/imgs/banner.jpg);
+
+width: 100%;
+height: 60vh;
+background-size: cover;
+background-position-x: center;
+background-position-y: 100px;
+background-repeat: no-repeat;
+background-attachment: fixed;
+display: flex;
+flex-direction: column ;
+justify-content: center;
+align-items: flex-start;
+
+
+  }
+
+  #banner h1{
+    color: coral;
+  }
+  #banner button{
+    background-color: coral;
+  }
+  #banner button:hover {
+    background-color: black;
+  }
+
+
+
+
+  footer{
+    background-color: #222222;
+
+  }
+  footer h5{
+    color: white;
+    font-weight: 700;
+    font-size: 1.2rem;
+  }
+
+  footer li{
+    padding-bottom: 4px;
+  }
+
+  footer li a{
+    font-size: .8rem;
+    color: #949393;
+    text-decoration: none;
+  }
+  footer li a:hover{
+    color: #fff;
+  }
+  footer .copyright a{
+    color: black;
+    height: 40px;
+    width: 40px;
+    background-color: #fff;
+    display: inline-block;
+    text-align: center;
+    line-height: 38px;
+    border-radius: 50% ;
+    transition: .3s ease;
+    margin: 0 5px;
+  }
+  footer .copyright a:hover{
+    color: #fff;
+    background-color: coral;
+  }
+
+  footer p{
+    color: #fff;
+  }
+  footer .copyright img{
+    width: 30%;
+  }
+  .logo{
+    width: 40px ;
+    height: 40px;
+  }
+  .navbar .brand{
+    color: coral;
+    margin: 3px 5px;
+    font-size: 1.5rem;
+  }
+  .small-img-group{
+    display: flex;
+    justify-content: space-between;
+
+  }
+  .small-img-col{
+    flex-basis: 24%;
+    cursor: pointer;
+  }
+
+.single-product input{
+  width: 50px;
+  height: 40px;
+  padding-left: 10px;
+  font-size: 16px;
+  margin-right: 10px;
+}
+
+  .single-product input:focus{
+    outline: none;
+
+  }
+  .single-product .buy-button{
+    background-color: coral;
+    opacity: 1;
+    transition: .4s all;
+  }
+  .single-product .buy-button:hover{
+    background-color: rgb(53, 53, 53);
+  } 
+
+
+
+  /* Cart */
+
+
+  .cart table{
+    width: 100%;
+    border-collapse: collapse;
+  }
+  .cart .product-info{
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .cart th{
+    text-align: left;
+    padding: 5px 10px;
+    color: #fff;
+    background-color: coral;
+  }
+  .cart td{
+    padding: 10px 20px;
+
+  }
+
+  .cart td img{
+    width: 80px;
+    height: 80px;
+    margin-right: 10px;
+  }
+
+  .cart td input{
+    width: 40px;
+    height: 30px;
+    padding: 5px;
+  }
+  .cart td a{
+    color: coral;
+  }
+  .cart .remove-btn{
+    color: coral;
+    text-decoration: none;
+    font-size: 14px;
+    background-color: white;
+    border: none;
+    width: 100%;
+  }
+  .cart .edit-btn{
+    color: coral;
+    text-decoration: none;
+    font-size: 15px;
+    background-color: white;
+    border: none;
+    
+  }
+  .cart .product-info p{
+    margin: 3px;
+  }
+
+
+  .cart-total{
+    display: flex;
+    justify-content: flex-end;
+  }
+  .cart-total table{
+    width: 100%;
+    max-width: 500px;
+    border-top: 3px solid coral;
+  }
+  .checkout-container{
+    display: flex;
+    justify-content: flex-end ;
+  }
+
+  .checkout-btn{
+    background-color: coral;
+    color: #fff;
+    
+  }
+  .checkout-btn:hover{
+    background-color: rgb(29, 29, 29);
+    color: #fff;
+    
+  }
+
+  /* login */
+  #login-form{
+    width: 50%;
+    margin: 5px auto;
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid coral;
+  }
+  #login-form input{
+    width: 50%;
+    margin: 5px auto;
+
+
+  }
+  #login-form #login-btn{
+    background-color: coral;
+    color: white;
+  }
+  #login-form #register-url{
+    color: coral;
+  }
+
+  /* Register */
+  #register-form{
+    width: 50%;
+    margin: 5px auto;
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid coral;
+  }
+  #register-form input{
+    width: 50%;
+    margin: 5px auto;
+  }
+  #register-form #register-btn{
+    background-color: coral;
+    color: white;
+  }
+  #register-form #login-url{
+    color: coral;
+  }
+
+
+  /* Account Form */
+  #account-form{
+    width: 50%;
+    margin: 30px auto;
+    padding: 20px;
+  }
+  #account-form input{
+    margin: 5px auto;
+  }
+  #account-form #change-pass-btn{
+    color: white;
+    background-color: coral;
+  }
+  .account-info #order-btn,#logout-btn{
+    color: coral;
+    text-decoration: none;
+  }
+
+  /* Order */
+  .order table{
+    width: 100%;
+    border-collapse: collapse;
+  }
+  .order .product-info{
+    display: flex;
+    flex-wrap:wrap;
+  }
+  .order th{
+    text-align: left;
+    padding: 5px 10px;
+    color: white;
+    background-color: coral;
+  }
+
+  .order td{
+    padding: 10px 20px;
+
+  }
+  .order td img{
+    width: 80px;
+    height: 80px;
+    margin-right: 10px;
+  }
+
+
+
+  /* Checkout */
+
+  #checkout-form .checkout-small-element{
+    display: inline-block;
+    width: 48%;
+    margin: 10px auto; 
+  }
+
+
+
+  #checkout-form .checkout-large-element{
+    width: 97%;
+  }
+  #checkout-form .checkout-btn-container{
+    margin: 10px;
+    text-align: right;
+    margin-right: 40px;
+  }
+
+
+  #checkout-form #checkout-btn{
+    color: white;
+    background-color: coral;
+  }
+  #checkout-form #checkout-btn:hover{
+    color: white;
+    background-color: rgb(253, 83, 22);
+  }
